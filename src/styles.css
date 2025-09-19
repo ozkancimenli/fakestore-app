@@ -1,0 +1,36 @@
+/* Global dark theme with Bootstrap */
+body {
+  background-color: #0b0c10;
+}
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.container {
+  color: #e2e8f0;
+}
+
+.card {
+  background: #111317;
+  color: #e2e8f0;
+}
+
+.card .card-title {
+  color: #f1f5f9;
+}
+
+.alert-warning,
+.alert-info,
+.alert-danger,
+.alert-success {
+  color: #0b0c10;
+}
+
+.btn-primary {
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+img {
+  user-select: none;
+}
